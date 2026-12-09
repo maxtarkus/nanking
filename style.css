@@ -12,9 +12,18 @@ body {
 .head {
     display: block;
     background-color: rgba(177, 6, 6, 0.829);
-    color: #838383;
+    background-image:  linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(Iwane_Matsui_rides_into_Nanjing.jpg), url(A_16-year-old_girl_raped_by_Japanese_soldiers_during_the_Nanjing_Massacre.jpg), url(Chinese_captives_in_Nanking.jpg) ;
+    background-position: center left, center center,center right;
+    /* Control size for each image */
+    background-size: 660px, 600px, 660px;
+  
+  /* Prevent tiling */
+   background-repeat: no-repeat, no-repeat;
+   
+
+    color: #ebebeb;
     padding: 10px;
-    padding-bottom: 50px;
+    padding-bottom: 100px;
     padding-top: 15px;
     padding-left: 15px;
     font-size: x-large;
@@ -74,6 +83,7 @@ main {
   flex: 1;
   padding: 0px;
   background-color: #cfbaba;
+  color: #1f1f1f;
 }
 main section {
   margin-bottom: 50px;
